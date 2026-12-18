@@ -25,3 +25,7 @@ Hardware Components Used
 - Wheels
 - Jumper Wires and Connectors
 - Buzzer
+
+Working Principle
+
+The Spy Robot is controlled remotely through Wi-Fi. The ESP32-CAM module captures live video and allows the user to monitor the surroundings. The BO motors and motor driver help the robot move in different directions. The metal detector module detects nearby metal objects and the buzzer provides an alert when metal is detected. The system is powered by a 12V battery supply.
