@@ -15,3 +15,13 @@ Objectives
 - To enable remote operation of the robot.
 - To make surveillance easier in difficult areas.
 .
+Hardware Components Used
+
+- ESP32-CAM Module
+- BO Motors
+- Motor Driver
+- Metal Detector Module
+- 12V Battery Supply
+- Wheels
+- Jumper Wires and Connectors
+- Buzzer
