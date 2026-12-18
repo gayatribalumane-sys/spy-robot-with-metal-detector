@@ -1,3 +1,16 @@
 # spy-robot-with-metal-detector
 An IoT-based spy robot controlled through Wi-Fi using ESP32-CAM, with a metal detection feature.
 .
+Introduction
+
+The Spy Robot with Metal Detector is an IoT-based project designed for surveillance and metal detection. The robot is controlled remotely through Wi-Fi using an ESP32-CAM module. It provides live camera monitoring and helps detect metal objects in its surroundings.
+
+The main purpose of this project is to make remote surveillance easier and safer.
+
+Objectives
+
+- To develop a Wi-Fi-controlled spy robot.
+- To provide live video monitoring using ESP32-CAM.
+- To detect metal objects using a metal detector sensor.
+- To enable remote operation of the robot.
+- To make surveillance easier in difficult areas.
