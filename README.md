@@ -14,3 +14,4 @@ Objectives
 - To detect metal objects using a metal detector sensor.
 - To enable remote operation of the robot.
 - To make surveillance easier in difficult areas.
+.
