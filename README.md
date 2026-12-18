@@ -37,3 +37,5 @@ The Spy Robot with Metal Detector is a useful IoT-based project that combines wi
 https://github.com/gayatribalumane-sys/spy-robot-with-metal-detector/blob/main/IMG_20250305_103618.jpg
 
 https://github.com/gayatribalumane-sys/spy-robot-with-metal-detector/blob/main/IMG_20250305_103706.jpg
+
+https://github.com/gayatribalumane-sys/spy-robot-with-metal-detector/blob/main/Screenshot_2026-12-16-20-41-38-00_99c04817c0de5652397fc8b56c3b3817.jpg
